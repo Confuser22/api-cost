@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="340" viewBox="0 0 800 340" role="img" aria-label="The cost of a request falls onto the chat's running total beside the message box, then the list of what each model cost opens above it.">
+  <style>
+    text { font-family: ui-monospace, 'Cascadia Mono', 'SF Mono', Menlo, Consolas, monospace; font-size: 14px; }
+    .ui { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
+    .dim { fill: #8b949e; }
+    .text { fill: #e6e6e3; }
+    .green { fill: #3fb950; }
+    .bold { font-weight: 700; }
+  </style>
+  <rect width="800" height="340" rx="14" fill="#1f1f1e"/>
+
+  <!-- The chat -->
+  <rect x="190" y="34" width="290" height="42" rx="12" fill="#2d2d2b"/>
+  <text class="ui text" x="208" y="60">Can you add a dark mode to the site?</text>
+  <text class="ui text" x="34" y="116">Done. The switch is in the header, and it</text>
+  <text class="ui text" x="34" y="138">remembers your choice next time.</text>
+
+  <!-- The message box -->
+  <rect x="24" y="246" width="466" height="66" rx="14" fill="#2a2a28" stroke="#44443f"/>
+  <text class="ui dim" x="44" y="284">Reply…</text>
+  <circle cx="462" cy="279" r="14" fill="#d97757"/>
+  <path d="M462 285v-12m-5 5 5-5 5 5" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- One request's cost: hangs, falls, lands -->
+  <g opacity="0">
+    <text x="520" y="40"><tspan class="green bold">+$0.03</tspan><tspan class="green" dx="8">Opus</tspan></text>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.33;0.34;1" dur="10s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 0;0 228;0 228" keyTimes="0;0.2;0.33;1" calcMode="spline" keySplines="0 0 1 1;0.333 0 0.667 0.333;0 0 1 1" dur="10s" repeatCount="indefinite"/>
+  </g>
+
+  <!-- The running total -->
+  <text class="bold green" x="520" y="278">$12.31
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.33;0.331;1" dur="10s" repeatCount="indefinite"/>
+  </text>
+  <text class="bold green" x="520" y="278" opacity="0">$12.34
+    <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.33;0.331;1" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="fill" values="#ffd33d;#ffd33d;#3fb950;#3fb950" keyTimes="0;0.35;0.38;1" dur="10s" repeatCount="indefinite"/>
+  </text>
+  <text class="dim" x="520" y="298">512K in · 96K out</text>
+
+  <!-- The list that opens on hover -->
+  <g opacity="0">
+    <rect x="510" y="66" width="270" height="190" rx="8" fill="#1f1f1e" stroke="#55554f"/>
+    <text class="dim" x="524" y="90">At API prices</text>
+    <text class="text" x="524" y="112">This session <tspan class="green">$12.34</tspan></text>
+    <text class="text" x="524" y="134">All time <tspan class="green">$481.20</tspan></text>
+    <text class="text bold" x="524" y="162">Opus 5.6</text>
+    <text class="green bold" x="766" y="162" text-anchor="end">$9.12</text>
+    <text class="dim" x="541" y="182">380K in · 71K out</text>
+    <text class="text bold" x="524" y="210">Sonnet 5.6 · sub-agents</text>
+    <text class="green bold" x="766" y="210" text-anchor="end">$3.22</text>
+    <text class="dim" x="541" y="230">132K in · 25K out</text>
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.5;0.52;0.95;0.97;1" dur="10s" repeatCount="indefinite"/>
+  </g>
+  <g opacity="0">
+    <path d="M0 0v15l4-4 3 6 2.5-1-3-6h5.500z" fill="#fff" stroke="#000" stroke-width="0.8"/>
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.4;0.42;0.95;0.97;1" dur="10s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="translate" values="700 326;700 326;562 284;562 284" keyTimes="0;0.42;0.5;1" dur="10s" repeatCount="indefinite"/>
+  </g>
+</svg>

@@ -1,0 +1,14 @@
+# The author's own local install reads the plugin folder through this file.
+# The public marketplace is .claude-plugin/marketplace.json at the root.
+api-cost/.claude-plugin/marketplace.json
+
+# Written by Claude Code when it checks the mod's types.
+api-cost/.claude-plugin/types/
+
+# Old design sketches.
+preview/
+
+node_modules/
+*.log
+.DS_Store
+Thumbs.db

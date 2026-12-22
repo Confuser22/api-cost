@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "confuser22-api-cost",
+  "owner": { "name": "Confuser22" },
+  "description": "API cost estimate: a Claude Code mod that shows what your chat would cost at API list prices.",
+  "plugins": [
+    {
+      "name": "api-cost",
+      "source": "./api-cost",
+      "description": "Estimates what a session's tokens would cost at API list prices, per model, beside the prompt and in a side pane.",
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "category": "productivity",
+      "keywords": ["cost", "tokens", "usage", "pricing", "claude-code-mod"]
+    }
+  ]
+}

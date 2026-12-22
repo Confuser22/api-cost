@@ -1,0 +1,14 @@
+{
+  "name": "api-cost",
+  "version": "0.19.1",
+  "description": "Estimates what this session's tokens would cost at API list prices, per model, beside the prompt and in a side pane.",
+  "author": {
+    "name": "Confuser22",
+    "url": "https://github.com/Confuser22"
+  },
+  "homepage": "https://github.com/Confuser22/api-cost",
+  "repository": "https://github.com/Confuser22/api-cost",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "keywords": ["cost", "tokens", "usage", "pricing", "claude-code-mod"],
+  "types": "./types/index.d.ts"
+}
