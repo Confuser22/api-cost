@@ -24,7 +24,7 @@ const TITLE = 'API cost estimate'
 const CARD = 'api-cost-card'
 const CARD_TITLE = 'API cost'
 /** Shown by /api-cost, so it is plain which copy of the mod is running. */
-const VERSION = '0.19.1'
+const VERSION = '0.19.2'
 const EMPTY: Tally = { models: [] }
 
 // Change the tag when a tally's fields change: it declines what an earlier
@@ -618,8 +618,9 @@ export const register: Register = on => {
         <Text> </Text>
         <Text dimColor>
           In and out are new tokens only; the cache re-reads are priced but
-          not counted. Counts requests since this mod loaded. An estimate, not a bill: on a
-          subscription nothing here is charged.
+          not counted. Requests made before this mod was installed are not
+          included. An estimate, not a bill: on a subscription nothing here is
+          charged.
         </Text>
         {sum.unpriced.length > 0 && (
           <Text color="warning">

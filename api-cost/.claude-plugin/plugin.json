@@ -1,6 +1,6 @@
 {
   "name": "api-cost",
-  "version": "0.19.1",
+  "version": "0.19.2",
   "description": "Estimates what this session's tokens would cost at API list prices, per model, beside the prompt and in a side pane.",
   "author": {
     "name": "Confuser22",

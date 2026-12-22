@@ -13,13 +13,15 @@ Every answer you get uses tokens. This mod counts them and shows what they would
 
 ## Install
 
-In Claude Code, type:
+In Claude Code in a terminal, type:
 
 ```
 /plugin install api-cost --marketplace Confuser22/api-cost
 ```
 
 The readout appears to the right of the message box. If you don't see it, start a new chat.
+
+**Using the desktop app?** The terminal and the desktop app on the same computer share their plugins, so installing it once in the terminal covers both. If you only have the desktop app, open a chat in the **Code** tab and ask Claude: "Install the Claude Code plugin api-cost from the marketplace Confuser22/api-cost."
 
 To get new versions by themselves, open `/plugin`, go to **Marketplaces**, pick `confuser22-api-cost` and turn on auto-update.
 
